@@ -5,7 +5,7 @@
 
 pyyaml==6.0.4
 jsonschema==4.26.0
-ollama==0.6.3
+ollama==0.6.5
 
 # Security and validation
 pathspec==1.1.1
