@@ -3,9 +3,9 @@
 # PINNED for the same reason as requirements-api.txt: these are the versions the
 # full test suite was verified against. Bump on purpose, in a PR, with tests green.
 
-pyyaml==6.0.4
+pyyaml==6.0.5
 jsonschema==4.26.0
-ollama==0.6.3
+ollama==0.6.5
 
 # Security and validation
 pathspec==1.1.1
